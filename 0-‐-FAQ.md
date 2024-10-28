@@ -57,4 +57,5 @@
 
 * Who worked on this fork and ows the intellectual propperty
   * This work is the Orange fork. It was expected to publish it in opensource around year 2018, but troubles with internal processes and developers moves made this fork forgotten. In addition, main contributor of this fork worked also on it as side project on leisure time. Thus, because the topic of this project came back, the fork has been done with less content and more focused on what was done at Orange side. An [older fork has been done](https://github.com/pylapp/tapsterbot) few years ago, with rewritten history because of Git troubles.
+  * The main maintainer of the fork, worked on the project on its his free time, and open source referent and GitHub administrator too made the operation to complete the open source process (even if the tracker ticket for this operation were ost due to tools migrations)
   * Consider this fork as the Orange fork.
