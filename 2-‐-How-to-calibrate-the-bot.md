@@ -20,7 +20,7 @@ For iOS, keep in mind you have to build the app with certificates, purchased App
 ```shell
   appium --pre-launch --default-capabilities '{
     "udid": "UDID of your iOS device",
-    "app": "the app identifier",
+    "app": "orange.iva.toolfactory.tapster.calibration.ios",
     "platformName": "iOS",
     "deviceName": "the model of your device",
     "platformVersion": "the version of the OS",
@@ -37,8 +37,8 @@ For Android
     "platformVersion": "the version of the OS",
     "deviceName": "a name for your device",
     "autoLaunch": "true",
-    "appPackage": "the calibration app package",
-    "appActivity": the MainActivity of the app calibration"
+    "appPackage": "orange.iva.toolfactory.tapster.calibration.android",
+    "appActivity": orange.iva.toolfactory.tapster.calibration.android.MainActivity"
   }'
 ```
 
