@@ -21,24 +21,6 @@
   * Check the Z value defined in you calibraiton used fiven as a parameter to the server
   * The system will use the lowest value between the Z of the contact point, the Z of the point1 and the Z on the point2, so you can make contactPoint.z lower in this JSON file
 
-* Where are placed the servomotors on the bot's top plate?
-  * You can have a look on [this picture](https://raw.githubusercontent.com/pylapp/tapsterbot/bb8/.dev/captures/robot-servomotors.jpg "Picture of top plate")
-
-* What kind of things should display the calibration app?
-  * You can have a look on [this picture](https://raw.githubusercontent.com/pylapp/tapsterbot/bb8/.dev/captures/robot-calibration_app.jpg "Screen capture")
-
-* How can I be sure I have calibrated the bot to a device?
-  * You may have some outputs on your terminal [like these](https://github.com/pylapp/tapsterbot/raw/bb8/.dev/captures/robot-calibration-device-samsung_galaxy_a3.png "Screen capture")
-
-* How can I be sure I have calibrated the arms of the bot?
-  * You may have some outputs on your terminal [like these](https://raw.githubusercontent.com/pylapp/tapsterbot/bb8/.dev/captures/robot-calibration-arms-samsung_galaxy_a3.png "Screen capture")
-
-* I think my calibration data have been fucked up, what should be the format of these values?
-  * You can have a look on [this file](https://raw.githubusercontent.com/pylapp/tapsterbot/bb8/.dev/calibration-samsung-galaxy-a3.json "JSON calibration data")
-
-* How can I test quickly the HTTP requests the robot can deal?
-  * You can have a look on [this file](https://github.com/pylapp/tapsterbot/blob/bb8/doc/curl-commands.md "CURL commands and results")
-
 * How can I reach my bot available at xxx.xxx.xxx.xxx:yyyy?
   * Define the IP address and the port in the client you use
   * Run the bot's server with the dedicated parameters (--address and --port)
@@ -51,9 +33,6 @@
     sudo usermod -a -G dialout <username>;
     sudo chmod a+rw <port>;
   ```
-
-* And if my Tapster robot screams "Exterminate!"?
-  * Call The Doctor and Run You Clever Boy!
 
 * Who worked on this fork and ows the intellectual propperty
   * This work is the Orange fork. It was expected to publish it in opensource around year 2018, but troubles with internal processes and developers moves made this fork forgotten. In addition, main contributor of this fork worked also on it as side project on leisure time. Thus, because the topic of this project came back, the fork has been done with less content and more focused on what was done at Orange side. An [older fork has been done](https://github.com/pylapp/tapsterbot) few years ago, with rewritten history because of Git troubles.
